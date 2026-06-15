@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows7.0</TargetFramework>
+    <RootNamespace>Projekt___hlavolam</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\1080.jpg" />
+    <None Remove="Assets\Arduino.png" />
+    <None Remove="Assets\PHPstorm.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\1080.jpg" />
+    <Resource Include="Assets\Arduino.png" />
+    <Resource Include="Assets\PHPstorm.png" />
+  </ItemGroup>
+
+</Project>
